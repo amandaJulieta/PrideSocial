@@ -1,0 +1,24 @@
+/* Navbar LGBT */
+.navbar-lgbt {
+  background: linear-gradient(
+    90deg,
+    #e40303,
+    #ff8c00,
+    #ffed00,
+    #008026,
+    #004dff,
+    #750787
+  );
+}
+
+/* Texto blanco para que contraste */
+.navbar-lgbt .navbar-brand,
+.navbar-lgbt .nav-link {
+  color: white !important;
+  font-weight: 500;
+}
+
+/* Hover */
+.navbar-lgbt .nav-link:hover {
+  color: #f1f1f1 !important;
+}
